@@ -1,0 +1,242 @@
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block title %}
+Offstage
+{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/pages/home.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-background"></div>
+
+    <div class="container hero-content">
+
+        <div class="hero-logo">
+
+            <h1 class="off-text">
+                OFF
+            </h1>
+
+            <img
+                src="{% static 'images/logo/Artboard.svg' %}"
+                class="stage-logo"
+                alt="Offstage Logo"
+            >
+
+        </div>
+        <h2 class="hero-title">
+            WE DON'T JUST MAKE EVENTS.<br>
+            WE UNCOVER WHAT EVERYONE ELSE MISSES.
+        </h2>
+        
+        <p class="hero-subtitle">
+            behind every great show
+        </p>
+
+
+    </div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services">
+
+    <div class="services-container">
+
+    <section class="services-section">
+
+        <div class="services-heading">
+            <h2 class="services-title">Our Services</h2>
+    
+            <p class="services-subtitle">
+                WHAT WE DO
+            </p>
+        </div>
+    
+        <p class="services-intro">
+            Not just events. We reveal what happens behind them.
+            From events and workshops to courses,
+            everything we create carries the Off-Stage perspective—
+            the side everyone sees, and the side almost no one notices.
+        </p>
+    
+    </section>
+
+        <article class="service-block">
+
+            <img
+                src="{% static 'images/services/events-title.svg' %}"
+                class="service-title-art"
+                alt=""
+            >
+
+            <p class="service-description">
+                We don't just throw events.
+                We build experiences with a story behind every corner —
+                the parts everyone sees,
+                and the parts no one usually notices.
+            </p>
+
+            <a href="#" class="service-btn">
+
+                <span class="service-btn-front"></span>
+            
+                <span class="service-btn-label">
+                    Just start
+                </span>
+            
+            </a>
+
+        </article>
+
+        <!-- Workshops -->
+
+        <article class="service-block">
+
+            <img
+                src="{% static 'images/services/workshops-title.svg' %}"
+                class="service-title-art workshops-title"
+                alt=""
+            >
+
+            <p class="service-description">
+                Hands-on sessions built for people who actually want to learn something,
+                not just sit through a slide deck. Practical, sharp, and worth your time.
+            </p>
+
+            <a href="#" class="service-btn">
+
+                <span class="service-btn-front"></span>
+            
+                <span class="service-btn-label">
+                    Button
+                </span>
+            
+            </a>
+
+        </article>
+
+        <!-- Courses -->
+
+        <article class="service-block1">
+
+            <img
+                src="{% static 'images/services/courses-title.svg' %}"
+                class="service-title-art courses-title"
+                alt=""
+            >
+
+            <p class="service-description">
+                Structured, no-fluff learning designed to actually take you somewhere —
+                skills you can use, not just certificates to collect.
+            </p>
+
+            <a href="#" class="service-btn">
+
+                <span class="service-btn-front"></span>
+            
+                <span class="service-btn-label">
+                    Button
+                </span>
+            
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED EVENTS ================= -->
+
+<section class="featured-events">
+
+</section>
+
+<!-- ================= CONCEPT ================= -->
+
+<section class="concept">
+
+    <div class="concept-curve"></div>
+
+    <div class="concept-container">
+
+        <div class="concept-heading">
+
+            <img
+                src="{% static 'images/concept/group12.svg' %}"
+                alt="The Concept"
+                class="concept-title"
+            >
+
+        </div>
+
+        <h2 class="concept-main-title">
+            WE’RE NOT HERE TO JUST PUT ON EVENTS.
+        </h2>
+
+        <p class="concept-text">
+            Every event has a side everyone sees—and we're here to uncover the side no one pays attention to.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= About US ================= -->
+<section class="about-section">
+
+    <div class="aboutcurve"></div>
+
+    <div class="about-container">
+
+        <img
+            src="{% static 'images/about us.svg' %}"
+            alt="About Us"
+            class="about-title">
+
+        <p class="about-text">
+            Off-Stage is an event management organization built on one idea:
+            nothing opens smoothly by accident. People only see the moment on
+            stage — we're the ones building everything around it: the
+            organization, the details, the fast problem-solving, without the
+            theatrics.
+        </p>
+
+    </div>
+
+
+</section>
+
+<section class="footer-banner">
+
+</section>
+{% endblock %}
+
+{% block js %}
+
+{% if open_register %}
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+
+    document.getElementById("authModal").classList.add("active");
+
+    document.querySelector(".auth-login").style.display = "none";
+    document.querySelector(".auth-register").style.display = "block";
+
+});
+</script>
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,35 @@
+@font-face{
+    font-family:"Might";
+    src:url("../../fonts/Might.ttf") format("opentype");
+    font-weight:normal;
+    font-style:normal;
+}
+
+@font-face{
+    font-family:"Midalbe";
+    src:url("../../fonts/Midalbe.otf") format("opentype");
+    font-weight:normal;
+    font-style:normal;
+}
+
+@font-face{
+    font-family:"Inter";
+    src:url("../../fonts/Inter_24pt-Regular.ttf") format("truetype");
+    font-weight:400;
+}
+
+@font-face{
+    font-family:"Inter";
+    src:url("../../fonts/Inter_24pt-Medium.ttf") format("truetype");
+    font-weight:500;
+}
+
+@font-face{
+    font-family:"Inter";
+    src:url("../../fonts/Inter_24pt-Bold.ttf") format("truetype");
+    font-weight:700;
+}
+
+body{
+    font-family:"Inter",sans-serif;
+}

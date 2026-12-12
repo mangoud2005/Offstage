@@ -1,0 +1,125 @@
+.events-page{
+    padding:180px 0 120px;
+    background:linear-gradient(180deg,#3b0306 0%,#6b2b0b 100%);
+    min-height:100vh;
+}
+
+.events-container{
+    width:1240px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:70px;
+}
+
+.event-card{
+    position:relative;
+    width:100%;
+    height:280px;
+    border-radius:12px;
+    overflow:hidden;
+    display:block;
+    text-decoration:none;
+    transition:.35s;
+    background:#875d13;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+}
+
+.event-logo{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:18px;
+    transition:.35s;
+    z-index:2;
+}
+
+.event-logo-image{
+    width:180px;
+    height:180px;
+    object-fit:contain;
+    display:block;
+}
+
+.event-logo-title{
+    margin:0;
+    color:#fff;
+    font-size:32px;
+    font-weight:700;
+    text-align:center;
+    transition:.35s;
+}
+
+.event-card:hover .event-logo{
+    left:90px;
+    transform:translateY(-50%) scale(.85);
+}
+
+.event-card:hover .event-logo-title{
+    opacity:0;
+    transform:translateY(15px);
+}
+
+.event-overlay{
+    position:absolute;
+    inset:0;
+    background:#390205;
+    opacity:0;
+    transition:.35s;
+    display:flex;
+    align-items:center;
+    padding:0 80px;
+}
+
+.event-card:hover .event-overlay{
+    opacity:1;
+}
+
+.overlay-content{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.overlay-info{
+    margin-left:220px;
+    max-width:650px;
+    text-align:left;
+}
+
+.overlay-info h2{
+    font-size:42px;
+    margin-bottom:15px;
+    color:#ddd;
+}
+
+.overlay-info p{
+    font-size:20px;
+    line-height:1.7;
+    color:#ddd;
+}
+
+.details-btn{
+    flex-shrink:0;
+    padding:18px 45px;
+    border-radius:8px;
+    background:#FAAC24;
+    color:#3B0306;
+    font-size:22px;
+    font-weight:700;
+}
+
+.no-events{
+    color:white;
+    text-align:center;
+}

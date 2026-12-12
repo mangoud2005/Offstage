@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Events{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/pages/events.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="events-page">
+
+    <div class="events-container">
+
+        {% for event in events %}
+
+        <a href="{% url 'event_details' event.code %}" class="event-card">
+
+            <div class="event-logo">
+
+                {% if event.logo %}
+                <img
+                    class="event-logo-image"
+                    src="{{ event.logo.url }}"
+                    alt="{{ event.title }}"
+                >
+                {% endif %}
+
+                <h3 class="event-logo-title">
+                    {{ event.title }}
+                </h3>
+
+            </div>
+
+            <div class="event-overlay">
+
+                <div class="overlay-content">
+
+                    <div class="overlay-info">
+
+                        <h2>{{ event.title }}</h2>
+
+                        <p>
+                            {{ event.description|truncatewords:18 }}
+                        </p>
+
+                    </div>
+
+                    <span class="details-btn">
+                        View Details
+                    </span>
+
+                </div>
+
+            </div>
+
+        </a>
+
+        {% empty %}
+
+        <h2 class="no-events">
+            No Events Available
+        </h2>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

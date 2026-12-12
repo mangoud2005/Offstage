@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+{{ event.title }}
+{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/pages/event_details.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="event-hero">
+
+
+
+    <div class="hero-overlay">
+
+        {% if event.logo %}
+            <img
+                src="{{ event.logo.url }}"
+                class="hero-logo"
+                alt="{{ event.title }}"
+            >
+        {% endif %}
+
+        <h1>{{ event.title }}</h1>
+
+    </div>
+
+</section>
+
+<section class="event-about">
+
+    <div class="about-left">
+
+        <h2>About Event</h2>
+
+        <p>
+            {{ event.description }}
+            </p>
+
+    </div>
+
+    <div class="about-right">
+
+        <div class="info-card">
+
+            <div class="info-row">
+                <span>Event Fees</span>
+                <strong>{{ event.salary_per_worker }} EGP</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Event Venue</span>
+                <strong>{{ event.venue }}</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Event Date</span>
+                <strong>{{ event.start_date|date:"d M Y" }}</strong>
+                <p>/</p>
+                <strong>{{ event.end_date|date:"d M Y" }}</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Event Time</span>
+                <strong>{{ event.start_time }}</strong>
+                <p>/</p>
+                <strong>{{ event.end_time }}</strong>
+            </div>
+
+            <a
+                href="{% url 'event_register' event.code %}"
+                class="register-btn1"
+            >
+                Register Now
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<title>Ticket</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#efefef;
+    padding:50px;
+}
+
+.ticket{
+    width:760px;
+    margin:auto;
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+/* ==========================
+        Banner
+========================== */
+
+.banner{
+    position:relative;
+    width:100%;
+    height:220px;
+    overflow:hidden;
+}
+
+.banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.banner-overlay{
+    position:absolute;
+    inset:0;
+
+    background:linear-gradient(
+        rgba(59,3,6,.20),
+        rgba(59,3,6,.75)
+    );
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+}
+
+.banner-overlay h1{
+    font-size:48px;
+    letter-spacing:3px;
+}
+
+.banner-overlay p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:.9;
+}
+
+/* ==========================
+        Body
+========================== */
+
+.ticket-body{
+    padding:45px;
+}
+
+.info{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.info td{
+    padding:16px 10px;
+    border-bottom:1px solid #ececec;
+    font-size:18px;
+}
+
+.label{
+    width:220px;
+    font-weight:bold;
+    color:#3B0306;
+}
+
+/* ==========================
+        QR
+========================== */
+
+.qr{
+    text-align:center;
+    margin-top:45px;
+}
+
+.qr img{
+    width:200px;
+    height:200px;
+}
+
+.qr p{
+    margin-top:15px;
+    color:#666;
+    font-size:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="ticket">
+
+    {% if registration.event.banner %}
+    <div class="banner">
+
+        <img src="{{ registration.event.banner.url }}">
+
+        <div class="banner-overlay">
+
+            <h1>OFFSTAGE</h1>
+
+            <p>Official Event Ticket</p>
+
+        </div>
+
+    </div>
+    {% endif %}
+
+    <div class="ticket-body">
+
+        <table class="info">
+
+            <tr>
+                <td class="label">Ticket Number</td>
+                <td>{{ ticket.ticket_number }}</td>
+            </tr>
+
+            <tr>
+                <td class="label">Applicant</td>
+                <td>{{ registration.applicant.full_name }}</td>
+            </tr>
+
+            <tr>
+                <td class="label">Event</td>
+                <td>{{ registration.event.title }}</td>
+            </tr>
+
+            <tr>
+                <td class="label">Date</td>
+                <td>{{ registration.event.start_date }}</td>
+            </tr>
+
+            <tr>
+                <td class="label">Time</td>
+                <td>{{ registration.event.start_time }} - {{ registration.event.end_time }}</td>
+            </tr>
+
+            <tr>
+                <td class="label">Venue</td>
+                <td>{{ registration.event.venue.name }}</td>
+            </tr>
+
+            <tr>
+                <td class="label">Status</td>
+                <td>{{ ticket.status }}</td>
+            </tr>
+
+        </table>
+
+        {% if ticket.qr_image %}
+        <div class="qr">
+
+            <img src="{{ ticket.qr_image.url }}">
+
+            <p>
+                Scan this QR Code at the entrance
+            </p>
+
+        </div>
+        {% endif %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

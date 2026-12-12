@@ -1,0 +1,654 @@
+@font-face {
+    font-family: "Midable";
+    src: url("../../fonts/Midable.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "Might";
+    src: url("../../fonts/Might.ttf") format("opentype");
+}
+
+@font-face {
+    font-family: "Inter_24pt";
+    src: url("../../fonts/Inter_24pt-Bold.ttf") format("opentype");
+}
+
+
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.hero{
+    position: relative;
+    width:100%;
+    height:1156px;
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(250,172,36,0) 0%,
+            rgba(148,102,21,.75) 100%
+        ),
+        #3B0306;
+}
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:1156px;
+    height:1156px;
+
+    border-radius:50%;
+
+    background:#DD0505;
+
+    opacity:.6;
+
+    filter:blur(246px);
+
+    right:-350px;
+
+    top:250px;
+
+    z-index:1;
+}
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:900px;
+    height:900px;
+
+    border-radius:50%;
+
+    background:#DD0505;
+
+    opacity:.35;
+
+    filter:blur(260px);
+
+    left:-350px;
+
+    bottom:-350px;
+
+    z-index:1;
+}
+
+
+
+.hero-content{
+    position:relative;
+    width:100%;
+    height:100%;
+    z-index:5;
+}
+
+.hero-logo{
+    position:absolute;
+    left:50%;
+    top:180px;
+    transform:translateX(-50%);
+
+    width: 650px;
+    height: 700px;
+}
+
+
+.off-text{
+    position:absolute;
+
+    top:0;
+    left:50%;
+    transform: translateX(-50%) scaleX(1.40);
+    transform-origin: center;
+
+    font-family:"Might";
+    letter-spacing: 10px;
+    font-size: 360px;
+    line-height:.8;
+    color:#fff;
+
+    z-index:3;
+    color:#fff;
+    transition: color .35s ease;
+}
+
+
+.stage-logo{
+    position:absolute;
+
+    left:50%;
+    top:120px;  
+
+    transform:translateX(-50%);
+
+    width:560px;
+    height:auto;
+
+    z-index:2;
+
+    transition:
+    filter .35s ease,
+    transform .35s ease;
+}
+
+.hero-logo:hover .off-text{
+    color:#000;
+}
+
+.hero-logo:hover .stage-logo{
+    filter:
+        drop-shadow(0 0 4px #DD0505);
+
+    transform: translateX(-50%) scale(1);
+}
+
+
+
+
+
+.hero-subtitle{
+
+    position:absolute;
+
+    left:50%;
+
+    top:936px;
+
+    transform:translateX(-50%);
+
+    font-family:"Midable";
+
+    font-size:48px;
+
+    color:#FFF;
+
+    font-weight:400;
+    white-space:nowrap;
+
+}
+
+
+
+.hero-title{
+
+    position:absolute;
+
+    left:50%;
+
+    top:693px;
+
+    transform:translateX(-50%);
+
+    width:1213px;
+
+    text-align:center;
+
+    font-family:"Might";
+
+    font-size:96px;
+
+    line-height:76%;
+
+    color:#FFF;
+    font-weight:400;
+    white-space:nowrap;
+
+}
+
+
+.primary-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.secondary-btn:hover{
+
+    background:#FFF;
+
+    color:#260c06;
+
+}
+
+.what-we-do{
+
+    padding:120px 0 60px;
+
+    text-align:center;
+
+}
+
+.what-we-do h2{
+
+    font-family:"Midable";
+
+    font-size:65.684px;
+
+    color:#FAAC24;
+
+    font-weight:400;
+
+}
+
+.what-we-do p{
+
+    margin:40px auto 0;
+
+    width:75%;
+
+    font-family:"Inter";
+
+    font-size:30px;
+
+    font-weight:700;
+
+    line-height:120.7%;
+
+    text-align:center;
+
+    color:#000;
+
+}
+
+/* ==========================================================
+   SERVICES
+========================================================== */
+
+.services{
+
+    background:#F5F2EB;
+    padding-inline:80px;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   SERVICES SECTION
+=========================== */
+
+.services-section{
+    position: relative;
+    width:100%;
+    max-width:1240px;
+    margin: 0 auto;
+    background: #F5F2EB;
+}
+
+.services-container{
+    width:100%;
+    max-width:1240px;
+    margin:auto;
+}
+/* =========================
+   SERVICES HEADING
+========================= */
+
+.services-heading{
+    position: relative;
+    width:100%;
+    max-width: 1440px;
+    height: 240px;
+}
+
+.services-title{
+
+    position:absolute;
+
+    left:50%;
+    top:35px;
+
+    transform:translateX(-50%);
+
+    margin:0;
+
+    font-family:"Might";
+    font-weight:400;
+    font-size:189.474px;
+    line-height:1;
+
+    color:#DD0505;
+
+    white-space:nowrap;
+}
+
+.services-subtitle{
+
+    position:absolute;
+
+    left:50%;
+    top:150px;
+
+    transform:translateX(-50%);
+
+    margin:0;
+
+    font-family: "Midable", sans-serif;
+    font-weight:400;
+    font-size:65.684px;
+    line-height:1;
+
+    color:#FAAC24;
+
+    white-space:nowrap;
+}
+
+.services-intro{
+
+    font-family:"Inter_24pt";
+    font-size:30px;
+    font-weight:700;
+    text-align:center;
+    line-height:120.7%;
+
+    margin-bottom:120px;
+
+}
+
+.service-block{
+
+    margin-bottom:140px;
+    
+
+}
+
+.service-title-art{
+
+    display:block;
+    margin-bottom:40px;
+
+}
+
+.workshops-title{
+
+    width:396px;
+
+}
+
+.courses-title{
+
+    width:296px;
+
+}
+
+.service-description{
+
+    width:1240px;
+
+    font-family:"Inter_24pt";
+    font-size:40px;
+    font-weight:700;
+    line-height:1.35;
+
+    margin-bottom:60px;
+
+}
+
+.service-btn{
+
+    position:relative;
+    overflow:visible;
+
+    display:block;
+
+    width:170px;
+    height:61px;
+
+    margin:60px auto 0;
+
+    text-decoration:none;
+
+}
+
+.service-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:#FAAC24;
+
+    border-radius:3px;
+
+    z-index:0;
+
+    opacity:0;
+
+    transition:.3s;
+
+}
+
+.service-btn-front{
+
+    position:absolute;
+
+    inset:0;
+
+    background:#E2E2E2;
+
+    border-radius:3px;
+
+    z-index:1;
+}
+
+.service-btn-label{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:2;
+
+    font-family:"Inter";
+    font-size:36px;
+    font-weight:700;
+
+    color:#390205;
+
+    transition:.3s;
+
+}
+
+.service-btn:hover::before{
+
+    opacity:1;
+
+    transform:translate(10px,-10px);
+
+}
+
+.service-btn:hover .service-btn-label{
+
+    color:#DD0505;
+
+}
+
+
+
+
+
+/* ======================================
+   CONCEPT
+====================================== */
+
+.concept{
+
+    position: relative;
+
+    padding:230px 0 170px;
+
+    background:#090909;
+
+    color:#fff;
+
+    overflow:hidden;
+
+
+}
+
+.concept-curve{
+
+    position:absolute;
+
+    top:-90px;
+
+    left:0;
+
+    width:100%;
+
+    height:180px;
+
+    background:#F5F2EB;
+
+    border-radius:0 0 50% 50%;
+
+}
+
+.concept-container{
+
+    width:1240px;
+
+    margin:auto;
+
+    position:relative;
+
+    z-index:2;
+
+
+}
+
+.concept-title{
+
+    width:470px;
+
+    display:block;
+
+    margin-bottom:10px;
+
+}
+
+.concept-main-title{
+
+    width:1000px;
+    
+    font-family:"Might";
+
+    font-size:82px;
+
+    font-weight:400;
+
+    line-height:.95;
+
+    color:#fff;
+
+    /* margin-bottom:5px; */
+
+}
+
+.concept-text{
+
+    width:1180px;
+
+    color:#F1F1F1;
+
+    font-family:"Inter_24pt";
+
+    font-size:30px;
+
+    font-weight:700;
+
+    line-height:1.35;
+
+
+}
+
+
+.about-section{
+    background:#F5F2EB;
+    padding:200px 113px 70px 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-container{
+    max-width: 1227px;
+    margin:0 auto;
+
+    display:flex;
+    gap:25px;
+    align-items:stretch;   /* بدل flex-start */
+}
+
+.about-title{
+    width:396px;
+    flex-shrink:0;
+}
+
+.about-title svg{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.about-text{
+    width:830px;
+
+
+    font-family:"Inter_24pt";
+    font-size:24px;
+    font-weight:700;
+    line-height:1.4;
+    color:#000;
+    display:flex;
+    align-items:stretch;   
+    margin:0;
+}
+.about-text p{
+    margin:0;
+}
+
+.aboutcurve{
+    position: absolute;
+    top: -120px;
+    left: 0;
+
+    width: 100%;
+    height: 240px;
+
+    background: #000000;
+    border-radius: 0 0 50% 50%;
+    z-index: 1;
+}
+
+
+.footer-banner{
+    width:100%;
+    height:500px;          /* غيرها براحتك */
+
+    background:#840001;
+
+
+    position:relative;
+}
+
+/* *{
+    outline:1px solid red;
+} */
